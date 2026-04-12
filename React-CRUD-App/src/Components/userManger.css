@@ -1,0 +1,38 @@
+.usersListPage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 450px;
+}
+.createUserTitle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.formContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+.validation-error {
+    margin-top: 10px;
+}
+.navbar-container {
+    background: #e3e3e3;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.loader {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
