@@ -1,0 +1,50 @@
+.email-subscription-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6.5em;
+}
+.sub-container-email-subscription {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #000000;
+    border-radius: 20px;
+    gap: 5em;
+    padding: 40px 40px 60px 60px;
+}
+.title-email-subscription {
+    color: #fff;
+    font-family: Arial;
+    font-weight: 700;
+    font-size: 4em;
+    line-height: 70px;
+}
+.container-email {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+}
+.subscription-email-input {
+    background: #FFFFFF;
+    border: none;
+    min-width: 350px;
+    min-height: 50px;
+    border-radius: 25px;
+    padding: 12px 16px;
+    font-size: 1em;
+}
+.subscription-button {
+    font-family: Arial;
+    display: flex;
+    border: none;
+    min-width: 350px;
+    min-height: 50px;
+    border-radius: 25px;
+    background: #FFFFFF;
+    color: #000000;
+    font-weight: 500;
+    font-size: 1em;
+}

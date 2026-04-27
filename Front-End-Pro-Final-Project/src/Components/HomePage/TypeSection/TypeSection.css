@@ -1,0 +1,31 @@
+.type-container {
+    font-family: Arial;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2.5em;
+    background: #F0F0F0;
+    border-radius: 10px;
+}
+.type-category-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #FFFFFF;
+    border-radius: 10px;
+    width: 410px;
+    height: 300px;
+}
+.type-category {
+    font-family: Arial;
+    font-size: 2em;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+.type-category-image {
+    max-width: 250px;
+    max-height: 250px;
+}

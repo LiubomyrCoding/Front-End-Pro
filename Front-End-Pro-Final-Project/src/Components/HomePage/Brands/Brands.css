@@ -1,0 +1,11 @@
+.brands-container {
+    padding: 2em 0 2em 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #000;
+}
+.brand {
+    font-size: 2.5em;
+    color: #fff;
+}
